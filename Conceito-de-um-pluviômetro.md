@@ -1,4 +1,4 @@
-## Pluviômetro
+# Pluviômetro
 ### Como Funciona um Pluviômetro?
 Um pluviômetro é um instrumento utilizado para medir a quantidade de chuva que cai em uma determinada área e período. Ele captura a água da chuva e permite uma medição precisa do volume acumulado, geralmente em milímetros (mm). O funcionamento é simples: a chuva é coletada por um funil, que direciona a água para um cilindro graduado onde o volume de água pode ser lido. Cada milímetro de água acumulada no pluviômetro equivale a 1 litro de água por metro quadrado.
 Existem dois tipos principais de pluviômetros:
