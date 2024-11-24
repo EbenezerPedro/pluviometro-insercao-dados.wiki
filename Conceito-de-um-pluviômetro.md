@@ -2,7 +2,9 @@
 ### Como Funciona um Pluviômetro?
 Um pluviômetro é um instrumento utilizado para medir a quantidade de chuva que cai em uma determinada área e período. Ele captura a água da chuva e permite uma medição precisa do volume acumulado, geralmente em milímetros (mm). O funcionamento é simples: a chuva é coletada por um funil, que direciona a água para um cilindro graduado onde o volume de água pode ser lido. Cada milímetro de água acumulada no pluviômetro equivale a 1 litro de água por metro quadrado.
 Existem dois tipos principais de pluviômetros:
+
 •	Manual: Requer que uma pessoa faça a leitura da quantidade de água após um evento de chuva.
+
 •	Automático (ou digital): Utiliza sensores para registrar e enviar os dados automaticamente para um sistema de monitoramento.
 
 Imagem de um pluviômetro
@@ -17,10 +19,15 @@ A medição da quantidade de chuva utilizando um pluviômetro segue alguns passo
 Essa metodologia permite monitorar a quantidade de chuva de forma regular, fornecendo dados importantes para o estudo climático, agrícola e de recursos hídricos.
 ### Como Construir um Pluviômetro Caseiro?
 Para construir um pluviômetro simples em casa, você precisará dos seguintes materiais:
+
 •	Garrafa plástica transparente de 1 ou 2 litros
+
 •	Tesoura ou estilete
+
 •	Régua
+
 •	Caneta permanente ou fita adesiva
+
 Passos:
 1.	Corte da garrafa: Corte a parte superior da garrafa plástica, logo abaixo da área mais estreita. Use essa parte como um funil.
 2.	Monte o funil: Inverta a parte superior da garrafa e coloque-a na base para direcionar a água da chuva.
