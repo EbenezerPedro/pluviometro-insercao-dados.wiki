@@ -36,10 +36,15 @@ Passos:
 Após a chuva, observe o nível de água e compare com as marcações para determinar a quantidade de precipitação.
 ### A Importância dos Pluviômetros
 Os pluviômetros desempenham um papel essencial no monitoramento das condições climáticas e na gestão dos recursos hídricos. Suas principais importâncias incluem:
+
 •	Previsão e estudo climático: Permitem a análise precisa dos padrões de chuva, o que ajuda a prever enchentes, secas e outros eventos climáticos extremos.
+
 •	Agricultura: Medir a quantidade de precipitação é fundamental para planejar o uso de irrigação e garantir a saúde das plantações.
+
 •	Gestão de recursos hídricos: A quantidade de chuva coletada é um dado valioso para planejar a distribuição de água em uma região.
+
 •	Monitoramento de enchentes: Em áreas propensas a enchentes, os pluviômetros ajudam a prever o risco de inundações, alertando as autoridades com antecedência.
+
 Pluviômetros são, portanto, ferramentas simples, mas vitais para o entendimento e a gestão dos ciclos hídricos e climáticos.
 
 
