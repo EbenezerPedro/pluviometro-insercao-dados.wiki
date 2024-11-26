@@ -1,7 +1,7 @@
 ## Arquitetura Geral
 ### 1. Camada de Frontend
 
-  **Descrição:** A interface do usuário é construída usando HTML, CSS e JavaScript puro (ou com a ajuda de bibliotecas leves como jQuery, caso necessário).
+  **Descrição:** A interface do usuário é construída usando HTML, CSS e JavaScript.
 
  **Principais componentes:**
 * Formulário para inserção de dados: Campos para data, hora, volume coletado, cidade, bairro e observações.
