@@ -19,3 +19,6 @@
  4. Visualizar, validar e analisar o esquema; 
  5. Ocultar campos de documentos criptografados; 
  6. Inserir documentos em suas coleções usando o modo JSON ou o Editor Field-by-Field. 
+
+[FIGMA](https://www.figma.com/pt-br/) é uma ferramenta online de design de interface de utilizador (IU) que permite criar protótipos, wireframes e interfaces de aplicações. É uma plataforma colaborativa que permite que várias pessoas trabalhem no mesmo projeto em simultâneo, de forma remota. 
+O Figma é gratuito na sua versão básica e está disponível para Windows, Chrome, Mac e Linux.
