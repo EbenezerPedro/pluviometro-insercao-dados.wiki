@@ -35,3 +35,5 @@ Ferramenta de interface gráfica para gerenciar e visualizar dados armazenados n
 * **Colaborativa:**  Permite que múltiplos usuários insiram e visualizem dados.
 * **Escalável:**  MongoDB suporta fácil expansão e consultas complexas.
 * **Acessível:**  HTML, CSS e JavaScript são tecnologias amplamente conhecidas e compatíveis com navegadores.
+
+Link da figma do projeto [Pluviometro](https://www.figma.com/design/0xbMHH0InTiDjTUKUT0e32/PLUVIOMETRO)
