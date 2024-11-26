@@ -22,3 +22,5 @@
 
 [FIGMA](https://www.figma.com/pt-br/) é uma ferramenta online de design de interface de utilizador (IU) que permite criar protótipos, wireframes e interfaces de aplicações. É uma plataforma colaborativa que permite que várias pessoas trabalhem no mesmo projeto em simultâneo, de forma remota. 
 O Figma é gratuito na sua versão básica e está disponível para Windows, Chrome, Mac e Linux.
+
+Link da figma do projeto [FIGMA](https://www.figma.com/design/0xbMHH0InTiDjTUKUT0e32/PLUVIOMETRO)
