@@ -19,7 +19,7 @@
 **Principais responsabilidades:**
 * Receber e validar dados enviados pelo frontend.
 * Inserir, consultar, atualizar e excluir registros no MongoDB.
-* Implementar autenticação básica (e.g., usuários com login/senha).
+* Implementar autenticação básica (usuários com login/senha).
 
 ### 3. Banco de Dados
 
