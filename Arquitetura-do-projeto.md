@@ -1,0 +1,37 @@
+## Arquitetura Geral
+### 1. Camada de Frontend
+
+  **Descrição:** A interface do usuário é construída usando HTML, CSS e JavaScript puro (ou com a ajuda de bibliotecas leves como jQuery, caso necessário).
+
+ **Principais componentes:**
+* Formulário para inserção de dados: Campos para data, hora, volume coletado, cidade, bairro e observações.
+* Tabela dinâmica ou gráficos para exibir dados inseridos.
+* Scripts de validação no cliente para garantir que os dados básicos sejam válidos antes de enviar ao servidor.
+
+### 2. Camada de Backend
+
+**Descrição:** Responsável por gerenciar a lógica de negócio e a interação com o banco de dados.
+
+**Ferramentas sugeridas:**
+* Node.js (JavaScript no servidor).
+* Express.js para criar APIs.
+
+**Principais responsabilidades:**
+* Receber e validar dados enviados pelo frontend.
+* Inserir, consultar, atualizar e excluir registros no MongoDB.
+* Implementar autenticação básica (e.g., usuários com login/senha).
+
+### 3. Banco de Dados
+
+**MongoDB Compass:**
+
+Ferramenta de interface gráfica para gerenciar e visualizar dados armazenados no MongoDB.
+
+![Captura de tela 2024-11-26 201550](https://github.com/user-attachments/assets/1e78ff8b-3005-40b4-bced-82b1f5550f21)
+
+### Benefícios dessa Arquitetura
+
+* **Simples e direta:**  Ferramentas básicas e configuráveis.
+* **Colaborativa:**  Permite que múltiplos usuários insiram e visualizem dados.
+* **Escalável:**  MongoDB suporta fácil expansão e consultas complexas.
+* **Acessível:**  HTML, CSS e JavaScript são tecnologias amplamente conhecidas e compatíveis com navegadores.
