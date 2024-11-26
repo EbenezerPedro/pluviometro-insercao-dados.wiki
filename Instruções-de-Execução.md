@@ -9,16 +9,15 @@
 
 **Na página inicial, você verá um formulário com os seguintes campos:**
 
-**Data e Hora:** Informe a data e o horário da coleta de dados no formato correto (exemplo: 2024-11-26T15:00).
+* **Data e Hora:** Informe a data e o horário da coleta de dados no formato correto (exemplo: 2024-11-26T15:00).
 
-**Volume Coletado (mm):** Insira o volume de chuva medido em milímetros, usando apenas números.
+* **Volume Coletado (mm):** Insira o volume de chuva medido em milímetros, usando apenas números.
 
-**Bairro:** Escreva o nome da bairro onde o pluviômetro está instalado.
+* **Bairro:** Escreva o nome da bairro onde o pluviômetro está instalado.
 
-**Cidade:** Escreva o nome da cidade onde o pluviômetro está instalado.
+* **Cidade:** Escreva o nome da cidade onde o pluviômetro está instalado.
 
-**Observações** (opcional): Inclua qualquer informação adicional sobre a coleta (e.g., condições climáticas, problemas no equipamento, etc.).
-Preencha todos os campos obrigatórios.
+* **Observações** (opcional): Inclua qualquer informação adicional sobre a coleta (condições climáticas, problemas no equipamento, etc.). Preencha todos os campos obrigatórios.
 
 ###  3. Confirmação de Dados
 * Após clicar em "Enviar", uma mensagem aparecerá confirmando que os dados foram enviados com sucesso.
