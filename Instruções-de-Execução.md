@@ -20,11 +20,11 @@
 **Observações** (opcional): Inclua qualquer informação adicional sobre a coleta (e.g., condições climáticas, problemas no equipamento, etc.).
 Preencha todos os campos obrigatórios.
 
-## 3. Confirmação de Dados
+###  3. Confirmação de Dados
 * Após clicar em "Enviar", uma mensagem aparecerá confirmando que os dados foram enviados com sucesso.
 * Se algum campo estiver incorreto ou faltar informação, o sistema avisará o erro para que você corrija.
 
-## 4. Visualizando os Dados Coletados
+###  4. Visualizando os Dados Coletados
 
   Na página principal, procure a seção "Dados Coletados" ou um botão como "Ver Dados".
 
