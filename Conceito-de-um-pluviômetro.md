@@ -9,7 +9,7 @@ Existem dois tipos principais de pluviômetros:
 
 Imagem de um pluviômetro
 
-![Pluvio](https://github.com/user-attachments/assets/53ea1321-7608-4da4-aa5d-bd8514f3d5cc)   ![Pluviom](https://github.com/user-attachments/assets/cb859b5c-4d4e-4a53-85e0-23f5fc9a1d0a)
+ ![Pluviom](https://github.com/user-attachments/assets/cb859b5c-4d4e-4a53-85e0-23f5fc9a1d0a)
 
 ### Como Medir com um Pluviômetro?
 A medição da quantidade de chuva utilizando um pluviômetro segue alguns passos simples e diretos:
