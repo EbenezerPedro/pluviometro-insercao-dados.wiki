@@ -29,7 +29,7 @@ Link da figma do projeto [Pluviometro](https://www.figma.com/design/0xbMHH0InTiD
 
 [CONCEITO DE UM PLUVIÔMETRO](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Conceito-de-um-pluvi%C3%B4metro)
 
-[RIQUISITOS DE SISTEMA](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Requisitos-de-sistema)
+[REQUISITOS DE SISTEMA](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Requisitos-de-sistema)
 
 [ARQUITETURA DO PROJETO](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Arquitetura-do-projeto)
 
