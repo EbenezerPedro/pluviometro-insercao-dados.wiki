@@ -38,4 +38,4 @@ Ferramenta de interface gráfica para gerenciar e visualizar dados armazenados n
 
 Link da figma do projeto [Pluviometro](https://www.figma.com/design/0xbMHH0InTiDjTUKUT0e32/PLUVIOMETRO)
 
-Link da figma do projeto [Pluviometro](https://www.figma.com/design/0xbMHH0InTiDjTUKUT0e32/PLUVIOMETRO)
+ [FERRAMENTAS UTILIZADO NA CRIAÇÃO DE SISTEMA](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Ferramentas-utilizado-na-cria%C3%A7%C3%A3o-de-sistema)
