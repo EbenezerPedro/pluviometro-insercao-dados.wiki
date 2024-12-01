@@ -29,5 +29,7 @@ RN2: Validação da medição -> cada medição inserida deve conter uma unidade
 
 RN3: Controle de permissões -> Usuários colaboradores podem inserir e visualizar seus próprios dados, mas não excluí-los, apenas administrador pode editar ou excluir dados já validados.
 
+ [ARQUITETURA DO PROJETO](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Arquitetura-do-projeto)
+
  
 
