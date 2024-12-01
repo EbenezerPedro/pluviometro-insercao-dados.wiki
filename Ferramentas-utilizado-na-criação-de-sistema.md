@@ -25,4 +25,13 @@ O Figma é gratuito na sua versão básica e está disponível para Windows, Chr
 
 Link da figma do projeto [Pluviometro](https://www.figma.com/design/0xbMHH0InTiDjTUKUT0e32/PLUVIOMETRO)
 
-[INSTRUÇÃO DE EXECUÇÃO](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Instru%C3%A7%C3%B5es-de-Execu%C3%A7%C3%A3o)
+[1.PROPOSTA](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/1.Proposta)
+
+[CONCEITO DE UM PLUVIÔMETRO](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Conceito-de-um-pluvi%C3%B4metro)
+
+[RIQUISITOS DE SISTEMA](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Requisitos-de-sistema)
+
+[ARQUITETURA DO PROJETO](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Arquitetura-do-projeto)
+
+[INSTRUÇÕES DE EXECUÇÃO](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Instru%C3%A7%C3%B5es-de-Execu%C3%A7%C3%A3o)
+
