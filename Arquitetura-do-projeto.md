@@ -37,3 +37,5 @@ Ferramenta de interface gráfica para gerenciar e visualizar dados armazenados n
 * **Acessível:**  HTML, CSS e JavaScript são tecnologias amplamente conhecidas e compatíveis com navegadores.
 
 Link da figma do projeto [Pluviometro](https://www.figma.com/design/0xbMHH0InTiDjTUKUT0e32/PLUVIOMETRO)
+
+Link da figma do projeto [Pluviometro](https://www.figma.com/design/0xbMHH0InTiDjTUKUT0e32/PLUVIOMETRO)
