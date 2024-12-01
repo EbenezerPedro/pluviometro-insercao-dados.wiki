@@ -38,4 +38,13 @@ Ferramenta de interface gráfica para gerenciar e visualizar dados armazenados n
 
 Link da figma do projeto [Pluviometro](https://www.figma.com/design/0xbMHH0InTiDjTUKUT0e32/PLUVIOMETRO)
 
- [FERRAMENTAS UTILIZADO NA CRIAÇÃO DE SISTEMA](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Ferramentas-utilizado-na-cria%C3%A7%C3%A3o-de-sistema)
+ 
+[1.PROPOSTA](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/1.Proposta)
+
+[CONCEITO DE UM PLUVIÔMETRO](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Conceito-de-um-pluvi%C3%B4metro)
+
+[RIQUISITOS DE SISTEMA](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Requisitos-de-sistema)
+
+[FERRAMENTAS UTILIZADO NA CRIAÇÃO DE SISTEMA](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Ferramentas-utilizado-na-cria%C3%A7%C3%A3o-de-sistema)
+
+[INSTRUÇÕES DE EXECUÇÃO](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Instru%C3%A7%C3%B5es-de-Execu%C3%A7%C3%A3o)
