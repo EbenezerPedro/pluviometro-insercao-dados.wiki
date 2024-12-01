@@ -49,7 +49,7 @@ Pluviômetros são, portanto, ferramentas simples, mas vitais para o entendiment
 
  [1.PROPOSTA](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/1.Proposta)
 
-[RIQUISITOS DE SISTEMA](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Requisitos-de-sistema)
+[REQUISITOS DE SISTEMA](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Requisitos-de-sistema)
 
 [ARQUITETURA DO PROJETO](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Arquitetura-do-projeto)
 
