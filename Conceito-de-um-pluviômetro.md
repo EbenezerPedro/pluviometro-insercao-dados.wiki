@@ -47,5 +47,7 @@ Os pluviômetros desempenham um papel essencial no monitoramento das condições
 
 Pluviômetros são, portanto, ferramentas simples, mas vitais para o entendimento e a gestão dos ciclos hídricos e climáticos.
 
+ [REQUISITOS DE SISTEMA](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Requisitos-de-sistema)
+
 
 
