@@ -32,8 +32,6 @@ RN3: Controle de permissões -> Usuários colaboradores podem inserir e visualiz
 
 [1.PROPOSTA](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/1.Proposta)
 
-[CONCEITO DE UM PLUVIÔMENTRO](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Conceito-de-um-pluvi%C3%B4metro)
-
 [ARQUITETURA DO PROJETO](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Arquitetura-do-projeto)
 
 [FERRAMENTAS UTILIZADO NA CRIAÇÃO DE SISTEMA](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Ferramentas-utilizado-na-cria%C3%A7%C3%A3o-de-sistema)
