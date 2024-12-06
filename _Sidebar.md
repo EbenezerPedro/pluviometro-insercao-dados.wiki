@@ -1,5 +1,4 @@
 * [1.Proposta](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/1.Proposta)
-* [Conceito de um pluviômetro](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Conceito-de-um-pluvi%C3%B4metro)
 * [Requisitos de sistema](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Requisitos-de-sistema)
 * [Arquitetura do projeto](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Arquitetura-do-projeto)
 * [Ferramentas utilizado na criação de sistema](https://github.com/EbenezerPedro/pluviometro-insercao-dados/wiki/Ferramentas-utilizado-na-cria%C3%A7%C3%A3o-de-sistema)
